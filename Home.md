@@ -18,7 +18,7 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 * Gabriel Rodrigues Pacheco - 17/0058280
 
 ### Project Owner
-* Professor Lamar
+* Professor Marcus Vinicius Lamar
 
 ### Developers
 
