@@ -12,7 +12,10 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 ## Roles:
 
 ### Scrum Master
-* Sena
+* Lucas de Sena - 13/0121894
+
+### Project Manager
+* Gabriel Rodrigues Pacheco - 17/0058280
 
 ### Project Owner
 * Professor Lamar
@@ -20,10 +23,24 @@ Sistema para avaliação de atividades acadêmicas remotas do CIC
 ### Developers
 
 * Gabriel Rodrigues Pacheco - 17/0058280
-* Sena
-* Rodrigo
+* Lucas de Sena - 13/0121894
+* Rodrigo Silva - Zedes 18/0139380
 * Luca Delpino Barbabella - 18/0125559
-* João
+* João Victor Alves - 18/0033760
 
 ## Issues:
 
+* **Alterações para concluir botão na página de registro**
+  > Foi necessário mudarmos o arquivo LoginCard.vue para concluirmos um botão na página com o intuito de registrar o usuário
+
+* **Criar página de Cadastro**
+  > Criamos o arquivo CadastrarPage.vue com o intuito de fornecer um formulário ao usuário para que possamos registrar o usuário a partir das informações fornecidas
+
+* **Incluir novas rotas do front-end**
+  > Modificamos o arquivo routes.js para incluir as rotas das páginas do front end
+
+* **Comunicação do front-end com o back-end para registro**
+  > Criamos o arquivo user_controller.rb para fazer o cadastro do usuário no banco de dados quando o front end faz a requisiçao
+
+* **Adição de novas rotas no back-end**
+  > Modificamos o arquivo routes.rb para adicionar as novas rotas que utilizamos no back end
